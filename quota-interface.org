@@ -41,7 +41,6 @@
     | token        | String | 用户标示                 |
     | patient_id   | String | 添加生理指标的管理对象ID |
     | cate         | String | 添加生理指标标识         |
-    | measure_time | String | 添加生理指标的时间戳     |
     | value        | String | 生理指标                 |
 *** 响应结构体
     #+CAPTION: 响应结构体
