@@ -16,7 +16,7 @@
 * 接口说明
   生理指标接口提供两个基本接口：获取和添加接口。
 ** 获取生理指标
-   获取接口URI：http://ip:port/hostname/quota/add
+   获取接口URI：http://ip:port/hostname/quota/list
 *** 请求结构体
    #+CAPTION: 获取生理指标接口
    | 字段名     | 类型   | 说明                     |
