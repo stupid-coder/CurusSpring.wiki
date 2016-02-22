@@ -36,6 +36,7 @@
 
 ** 预添加管理对象
    添加结构URI: http://ip:port/hostname/patient/preadd
+   原有对应接口：https://github.com/palfan/ncd_api/wiki/patient_preadd
 *** 请求结构体
     #+CAPTION: 请求结构体
     | 字段名    | 类型   | 说明                      |
