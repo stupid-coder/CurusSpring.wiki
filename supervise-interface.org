@@ -51,7 +51,7 @@
    | patient_id  | String | 获取生理指标的管理对象ID                                         |
    | weight_loss | String | 用户减重目标                                                     |
    | diet        | Map    | 用户的饮食：{"lunch":"7","dinner":"8","snacks":"1","fatink":"2"} |
-   | sports      | Map    | 用户的运动：{"1":"200"} 标示用户要参与运动1，200分钟             |
+   | activity    | Map    | 用户的运动：{"MediumWalk":"200"} 标示用户要参与运动1，200分钟    |
      
 **** 响应结构体
      #+CAPTION: 响应结构体
@@ -69,7 +69,7 @@
    | patient_id  | String | 获取生理指标的管理对象ID                                         |
    | weight_loss | String | 用户减重目标                                                     |
    | diet        | Map    | 用户的饮食：{"lunch":"7","dinner":"8","snacks":"1","fatink":"2"} |
-   | sports      | Map    | 用户的运动：{"1":"200"} 标示用户要参与运动1，200分钟             |
+   | activity    | Map    | 用户的运动：{"MediumWalk":"200"} 标示用户要参与运动1，200分钟    |
 
 **** 响应结构体
      #+CAPTION: 响应结构体
